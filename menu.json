@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-10T09:01:01.000Z",
+ "updatedAt": "2026-11-28T11:11:49.000Z",
  "info": {
   "name": "Luna Bar",
   "place": "Praia da Vagueira · Aveiro",
@@ -9,30 +9,30 @@
    "week": [
     {
      "open": "10:00",
-     "close": "20:00"
+     "close": "19:00"
     },
     {
-     "open": "10:00",
-     "close": "20:00"
+     "open": "12:00",
+     "close": "18:30"
     },
     null,
     null,
     {
-     "open": "10:00",
-     "close": "20:00"
+     "open": "12:00",
+     "close": "18:30"
     },
     {
      "open": "10:00",
-     "close": "20:00"
+     "close": "19:00"
     },
     {
      "open": "10:00",
-     "close": "20:00"
+     "close": "19:00"
     }
    ],
    "kitchenBefore": 60,
    "open": "10:00",
-   "close": "20:00",
+   "close": "19:00",
    "closedDays": [
     2,
     3
